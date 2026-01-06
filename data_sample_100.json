@@ -1,0 +1,13 @@
+[
+  {
+    "query_id": "sample_001",
+    "brand": "DingTalk",
+    "query_type": "Alternatives",
+    "query_text": "What are alternatives to DingTalk?",
+    "llm_model": "GPT-4o",
+    "response": "Sample response...",
+    "brand_mentioned": true,
+    "sentiment": 0,
+    "recommendation_strength": "N/A"
+  }
+]
